@@ -1,4 +1,4 @@
-        Study or Work 
+        Study or Work
 	What subject(s) are you studying?  
 	Is it very interesting?  
 	Do many students in your country study that subject?  
