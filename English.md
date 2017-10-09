@@ -5,8 +5,7 @@
 	What school/university do you attend?  
 	What do you plan to do after you finish your studies?  
 	Are you looking forward to working?
-
-	Home (Your accommodation)
+        Home (Your accommodation)
 
 	Can you describe the place where you live?  
 	How long have you lived there?  
