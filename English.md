@@ -1,6 +1,4 @@
 
-雅思口语9月Part 1新题
-
         Study or Work 
 
 	What subject(s) are you studying?  
