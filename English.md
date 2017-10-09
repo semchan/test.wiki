@@ -1,12 +1,17 @@
 
 雅思口语9月Part 1新题
 
-	# Study or Work 
+ Study or Work 
 	What subject(s) are you studying?
+
 	Is it very interesting?
+
 	Do many students in your country study that subject?
+
 	What school/university do you attend?
+
 	What do you plan to do after you finish your studies?
+
 	Are you looking forward to working?
 
 	Home (Your accommodation)
