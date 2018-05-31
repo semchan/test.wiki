@@ -16,3 +16,7 @@ http://www.siat.ac.cn/jgsz/kyxt/jcs/yjdy/znfs_50599/yjfx/
 https://blog.csdn.net/bingoplus/article/details/56667475
 
 https://blog.csdn.net/kl28978113/article/details/77480137
+
+Opencv face detection:
+https://blog.csdn.net/xingchenbingbuyu/article/details/51472330
+https://www.cnblogs.com/cheungxiongwei/articles/7636423.html
