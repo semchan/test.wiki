@@ -21,4 +21,7 @@ Opencv face detection:
 https://blog.csdn.net/xingchenbingbuyu/article/details/51472330
 https://www.cnblogs.com/cheungxiongwei/articles/7636423.html
 
+amazon go:
 https://images-na.ssl-images-amazon.com/images/I/F1DqftNLoOS.mp4
+
+http://36kr.com/p/5115188.html
