@@ -20,3 +20,5 @@ https://blog.csdn.net/kl28978113/article/details/77480137
 Opencv face detection:
 https://blog.csdn.net/xingchenbingbuyu/article/details/51472330
 https://www.cnblogs.com/cheungxiongwei/articles/7636423.html
+
+https://images-na.ssl-images-amazon.com/images/I/F1DqftNLoOS.mp4
