@@ -15,6 +15,7 @@ http://www.siat.ac.cn/jgsz/kyxt/jcs/yjdy/znfs_50599/yjfx/
 
 https://blog.csdn.net/bingoplus/article/details/56667475
 
+http://www.freepatentsonline.com/20150019391.pdf
 https://blog.csdn.net/kl28978113/article/details/77480137
 
 Opencv face detection:
