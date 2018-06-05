@@ -31,3 +31,5 @@ https://www.leiphone.com/news/201612/WRNdiEy9aTRUWIzB.html
 
 implemente for supper market:
 https://blog.csdn.net/sfM06sqVW55DFt1/article/details/79073206
+
+https://github.com/lsy641/face-recogniton-demo-using-BaiduAIPlatform
