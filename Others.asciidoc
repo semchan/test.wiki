@@ -7,3 +7,6 @@ sudo apt-get update
 sudo apt-get install ubuntu-make
 
 sudo umake ide visual-studio-code
+
+
+https://code.visualstudio.com/Download
