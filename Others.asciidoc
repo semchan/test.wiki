@@ -6,4 +6,4 @@ sudo apt-get update
 
 sudo apt-get install ubuntu-make
 
-umake web visual-studio-code
+sudo umake ide visual-studio-code
