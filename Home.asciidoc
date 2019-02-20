@@ -39,3 +39,5 @@ http://yyzn.cnu.edu.cn/docs/2017-11/20171127150452468733.pdf
 
 969 569 987
 9558
+
+sudo apt-get install meld 
